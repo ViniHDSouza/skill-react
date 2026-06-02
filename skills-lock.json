@@ -1,0 +1,36 @@
+{
+  "version": "1",
+  "source": "https://github.com/pedronauck/skills",
+  "installed_at": "2026-06-02",
+  "skills": {
+    "mine": {
+      "react": "latest",
+      "tailwindcss": "latest",
+      "storybook-stories": "latest",
+      "tech-logos": "latest",
+      "tanstack": "latest"
+    },
+    "curated": {
+      "vercel-composition-patterns": "latest",
+      "vercel-react-best-practices": "latest",
+      "zustand": "latest",
+      "xstate": "latest",
+      "shadcn": "latest",
+      "next-best-practices": "latest",
+      "vitest": "latest",
+      "hono": "latest"
+    },
+    "community": {
+      "building-components": "latest",
+      "motion": "latest",
+      "motion-react": "latest",
+      "fixing-motion-performance": "latest",
+      "design-spec-extraction": "latest",
+      "a11y-testing": "latest",
+      "elysia": "latest",
+      "drizzle-orm": "latest",
+      "drizzle-postgres": "latest",
+      "better-auth-best-practices": "latest"
+    }
+  }
+}
