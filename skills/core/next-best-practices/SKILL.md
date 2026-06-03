@@ -1,5 +1,5 @@
 ---
-name: "Next.js Boas Práticas"
+name: "next-best-practices/Next.js Boas Práticas"
 description: Next.js best practices - file conventions, RSC boundaries, data patterns, async APIs, metadata, error handling, route handlers, image/font optimization, bundling
 user-invocable: false
 ---

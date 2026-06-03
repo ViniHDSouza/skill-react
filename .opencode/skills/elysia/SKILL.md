@@ -1,5 +1,5 @@
 ---
-name: Elysia
+name: "elysia/Elysia"
 description: Expert guide for building APIs with the Elysia framework, including routing, validation, plugins, error handling, and type-safe handlers. Use when building APIs with Elysia framework, defining routes, plugins, or type-safe handlers.
 allowed-tools: Read, Grep, Glob
 ---

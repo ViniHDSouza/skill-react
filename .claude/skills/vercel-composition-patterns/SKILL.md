@@ -1,5 +1,5 @@
 ---
-name: "Composição Vercel"
+name: "vercel-composition-patterns/Composição Vercel"
 description:
   React composition patterns that scale. Use when refactoring components with
   boolean prop proliferation, building flexible component libraries, or

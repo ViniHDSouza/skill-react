@@ -1,5 +1,5 @@
 ---
-name: Tailwind CSS
+name: "tailwindcss/Tailwind CSS"
 description: Guide for Tailwind CSS v4 patterns and best practices. Use when styling components with Tailwind CSS, creating responsive layouts, or working with Tailwind 4 features. Don't use for plain-CSS authoring, CSS-in-JS libraries (styled-components, emotion), or non-Tailwind utility frameworks.
 allowed-tools: Read, Grep, Glob
 metadata:

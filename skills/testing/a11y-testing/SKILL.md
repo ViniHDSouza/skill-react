@@ -1,5 +1,5 @@
 ---
-name: Acessibilidade
+name: "a11y-testing/Acessibilidade"
 description: Automated accessibility testing with axe-core, Playwright, and jest-axe for WCAG compliance. Use when adding or validating a11y tests, running WCAG checks, or auditing UI accessibility.
 context: fork
 agent: test-generator

@@ -1,5 +1,5 @@
 ---
-name: "Extração de Design"
+name: "design-spec-extraction/Extração de Design"
 description: Extract comprehensive, production-ready JSON design specifications from visual inputs using a 7-pass serial architecture with cross-validation. Use when converting screenshots, mockups, or design exports into structured design tokens, component specs, accessibility analysis, and developer handoff artifacts.
 ---
 
