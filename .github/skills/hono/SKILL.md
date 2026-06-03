@@ -1,5 +1,5 @@
 ---
-name: hono
+name: "hono/Hono"
 description: Efficiently develop Hono applications using Hono CLI. Supports documentation search, API reference lookup, request testing, and bundle optimization.
 ---
 

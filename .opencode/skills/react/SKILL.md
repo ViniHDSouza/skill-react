@@ -1,5 +1,5 @@
 ---
-name: react
+name: "react/React Completo"
 description: Comprehensive React development guide covering component architecture, hooks, state management, TypeScript integration, useEffect patterns, and testing with Vitest. Use when creating React components, custom hooks, managing state, or any frontend React code. Essential for React 19+ development. Don't use for React Native, non-React frameworks (Vue, Svelte, Solid), or backend-only Node.js code.
 allowed-tools: Read, Grep, Glob
 metadata:

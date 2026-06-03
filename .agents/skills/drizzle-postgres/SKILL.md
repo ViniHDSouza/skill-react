@@ -1,5 +1,5 @@
 ---
-name: drizzle-postgres
+name: "drizzle-postgres/Drizzle PostgreSQL"
 description: |
   PostgreSQL and Drizzle ORM best practices. Triggers on: PostgreSQL, Postgres, Drizzle, database,
   schema, tables, columns, indexes, queries, migrations, ORM, relations, joins, transactions, SQL,

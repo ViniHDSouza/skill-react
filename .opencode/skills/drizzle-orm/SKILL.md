@@ -1,5 +1,5 @@
 ---
-name: drizzle-orm
+name: "drizzle-orm/Drizzle ORM"
 description: Expert guide for Drizzle ORM best practices, including schema definitions, queries, mutations, transactions, migrations, and performance optimization. Use when working with Drizzle ORM, database schemas, queries, or migrations.
 allowed-tools: Read, Grep, Glob
 ---

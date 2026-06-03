@@ -1,5 +1,5 @@
 ---
-name: shadcn
+name: "shadcn/shadcn-ui"
 description: Best practices for building UI components with shadcn/ui. Use when creating, customizing, or styling components with shadcn, working with Radix UI primitives, implementing design tokens, or following compound component patterns.
 allowed-tools: Read, Grep, Glob
 ---

@@ -1,5 +1,5 @@
 ---
-name: better-auth-best-practices
+name: "better-auth-best-practices/Better Auth"
 description: Skill for integrating Better Auth - the comprehensive TypeScript authentication framework.
 ---
 
