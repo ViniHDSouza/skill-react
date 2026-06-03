@@ -1,5 +1,5 @@
 ---
-name: zustand
+name: Zustand
 description: Expert guide for Zustand state management patterns, store organization, and best practices. Use when implementing client state management with Zustand, creating stores, or managing shared UI state across components.
 allowed-tools: Read, Grep, Glob
 ---

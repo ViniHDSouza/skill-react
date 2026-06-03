@@ -1,5 +1,5 @@
 ---
-name: xstate
+name: XState
 description: Comprehensive guide for XState v5 ecosystem including state machines, actors, @xstate/store, and TanStack Query integration. Use when implementing state machines, event-driven stores, client state management, or integrating XState with React and TanStack Query for data fetching orchestration.
 allowed-tools: Read, Grep, Glob
 ---

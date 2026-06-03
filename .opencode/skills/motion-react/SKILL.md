@@ -1,5 +1,5 @@
 ---
-name: motion-react
+name: Motion React
 description: |
   Build React animations with Motion (formerly Framer Motion) - gestures (drag, hover, tap),
   scroll effects, spring physics, layout animations, SVG, exit animations, and motion values.

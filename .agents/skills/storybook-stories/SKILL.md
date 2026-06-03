@@ -1,5 +1,5 @@
 ---
-name: storybook-stories
+name: Storybook
 description: Create, update, or refactor Storybook stories following the project's standard patterns. Use when adding stories for new components, updating existing stories, or fixing Storybook-related issues. Don't use for component implementation itself, design-system token changes, end-to-end browser tests, or non-Storybook documentation.
 metadata:
   author: Pedro Nauck

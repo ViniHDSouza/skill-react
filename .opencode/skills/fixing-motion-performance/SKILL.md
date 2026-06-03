@@ -1,5 +1,5 @@
 ---
-name: fixing-motion-performance
+name: "Performance Motion"
 description: Fix animation performance issues.
 ---
 

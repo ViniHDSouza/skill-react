@@ -1,0 +1,71 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "React Core",
+      "description": "React, composição, performance e Next.js — skills fundamentais para qualquer projeto React.",
+      "skills": [
+        "react",
+        "vercel-composition-patterns",
+        "vercel-react-best-practices",
+        "next-best-practices"
+      ]
+    },
+    {
+      "title": "State Management",
+      "description": "Gerenciamento de estado com Zustand, XState e TanStack (Query, Form, Router, Start).",
+      "skills": [
+        "zustand",
+        "xstate",
+        "tanstack"
+      ]
+    },
+    {
+      "title": "UI & Styling",
+      "description": "Tailwind CSS, shadcn/ui, construção de componentes e logos técnicos.",
+      "skills": [
+        "tailwindcss",
+        "shadcn",
+        "building-components",
+        "tech-logos"
+      ]
+    },
+    {
+      "title": "Animation",
+      "description": "Animações com Motion (Framer Motion) — gestos, scroll, physics, performance.",
+      "skills": [
+        "motion",
+        "motion-react",
+        "fixing-motion-performance"
+      ]
+    },
+    {
+      "title": "Testing",
+      "description": "Testes unitários com Vitest, acessibilidade com axe-core e stories com Storybook.",
+      "skills": [
+        "vitest",
+        "a11y-testing",
+        "storybook-stories"
+      ]
+    },
+    {
+      "title": "Backend & Auth",
+      "description": "APIs com Hono/Elysia, banco de dados com Drizzle ORM e autenticação com Better Auth.",
+      "skills": [
+        "hono",
+        "elysia",
+        "drizzle-orm",
+        "drizzle-postgres",
+        "better-auth-best-practices"
+      ]
+    },
+    {
+      "title": "Design",
+      "description": "Extração de specs de design a partir de inputs visuais.",
+      "skills": [
+        "design-spec-extraction"
+      ]
+    }
+  ]
+}
